@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Planner</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <p class="greeting">MY PERSONAL PLANNER</p>
+                <h1>My Daily Tasks <span>✦</span></h1>
+                <p class="subtitle">Atur harimu, selesaikan satu per satu.</p>
+            </div>
+
+            <div class="date-box">
+                <span>📅</span>
+                <p id="currentDate"></p>
+            </div>
+        </header>
+
+        <!-- Ringkasan -->
+        <section class="summary">
+
+            <div class="summary-card">
+                <span class="summary-icon">📝</span>
+                <p>Total Tugas</p>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <span class="summary-icon">✅</span>
+                <p>Selesai</p>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <span class="summary-icon">⏳</span>
+                <p>Belum Selesai</p>
+                <h2 id="remainingTasks">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Daftar Tugas -->
+        <section class="task-container">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Daftar Tugas</h2>
+                    <p>Jangan lupa selesaikan tugasmu!</p>
+                </div>
+
+                <span class="task-decoration">✿</span>
+            </div>
+
+            <!-- Input tugas -->
+            <form id="taskForm" class="task-form">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Tulis tugas yang ingin kamu kerjakan..."
+                    autocomplete="off"
+                >
+
+                <button type="submit">+ Tambah</button>
+            </form>
+
+            <!-- Progress -->
+            <div class="progress-section">
+                <div class="progress-info">
+                    <span>Progress Hari Ini</span>
+                    <span id="progressText">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <!-- List tugas -->
+            <ul id="taskList" class="task-list"></ul>
+
+            <div id="emptyMessage" class="empty-message">
+                <span>🌷</span>
+                <h3>Belum ada tugas!</h3>
+                <p>Yuk, tambahkan tugas pertamamu.</p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            Made with care <span>♡</span> | My Daily Planner
+        </footer>
+
+    </main>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
